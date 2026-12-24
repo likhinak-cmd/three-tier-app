@@ -39,7 +39,7 @@ services:
   db:
     image: mysql
     container_name: db_cont
-    environ[ment:
+    environment:
       - MYSQL_ROOT_PASSWORD=root
       - MYSQL_DATABASE=test_db 
     volumes:
