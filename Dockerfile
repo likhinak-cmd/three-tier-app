@@ -15,7 +15,14 @@ RUN apt-get update \
 RUN pip install mysqlclient
 RUN pip install --no-cache-dir -r requirements.txt
 
+# Copy application code
+COPY . .
+
 # stage 2 : final stage
+
+FROM python:3.9-slim
+
+WORKDIR /app/backend
 
 COPY --from=stageone /usr/local/lib/python3.9/site-packages/ /usr/local/lib/python3.9/site-packages/
 
