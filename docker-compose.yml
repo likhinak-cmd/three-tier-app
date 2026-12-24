@@ -4,6 +4,7 @@ services:
   nginx:
     build: ./nginx
     image: nginx
+    container_name: nginx_cont
     ports:
       - "80:80"
     restart: always
@@ -37,8 +38,8 @@ services:
 
   db:
     image: mysql
-    image_name: db_cont
-    environment:
+    container_name: db_cont
+    environ[ment:
       - MYSQL_ROOT_PASSWORD=root
       - MYSQL_DATABASE=test_db 
     volumes:
