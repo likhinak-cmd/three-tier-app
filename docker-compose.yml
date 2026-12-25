@@ -54,9 +54,6 @@ services:
       start_period: 60s
     networks:
       - three-tier-nw
-
       
-      
-    
 networks:
   three-tier-nw:
